@@ -1,0 +1,9 @@
+# Nirmal Amirthalingam
+
+> Senior Data Engineer in Chicago, IL. Builds and owns production data pipelines, automation and ML for healthcare (FHIR, HL7 v2, C-CDA, Surescripts). M.Eng. in Computer Engineering, Virginia Tech. Open to Forward Deployed Engineer, AI Engineer, Data Engineer and Data Scientist roles anywhere in the US.
+
+- [Portfolio](https://nirmal-25.github.io/): selected work, experience, projects and publications
+- [Resume (PDF)](https://nirmal-25.github.io/assets/Resume_NirmalAmirthalingam.pdf)
+- [LinkedIn](https://www.linkedin.com/in/nirmal-amirth/)
+- [GitHub](https://github.com/nirmal-25)
+- Contact: nirmalamirth99@gmail.com

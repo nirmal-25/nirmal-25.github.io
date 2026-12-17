@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nirmal Amirthalingam · Data &amp; AI Engineer</title>
+  <meta name="description" content="Nirmal Amirthalingam, Senior Data Engineer in Chicago. Production data pipelines, automation and ML for healthcare. Open to Forward Deployed, AI, Data Engineering and Data Science roles." />
+  <meta name="author" content="Nirmal Amirthalingam" />
+  <link rel="canonical" href="https://nirmal-25.github.io/" />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="google-site-verification" content="DCl7VAf9tcz6eD9gb67NfkNnJ1PKRNcg8qQiwpbx9Lk" />
+
+  <!-- Link previews (LinkedIn, Slack, email, iMessage) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nirmal-25.github.io/" />
+  <meta property="og:title" content="Nirmal Amirthalingam · Data & AI Engineer" />
+  <meta property="og:description" content="Production data pipelines, automation and ML for healthcare. Open to Forward Deployed, AI, Data Engineering and Data Science roles." />
+  <meta property="og:image" content="https://nirmal-25.github.io/assets/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Apply saved theme before paint to avoid a flash -->
+  <script>
+    document.documentElement.classList.add("js");
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+
+  <!-- Structured data: helps search engines and AI tools read the page -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nirmal Amirthalingam",
+    "jobTitle": "Senior Data Engineer",
+    "url": "https://nirmal-25.github.io/",
+    "image": "https://nirmal-25.github.io/assets/img/nirmal.jpg",
+    "address": { "@type": "PostalAddress", "addressLocality": "Chicago", "addressRegion": "IL", "addressCountry": "US" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Virginia Tech" },
+      { "@type": "CollegeOrUniversity", "name": "Amrita Vishwa Vidyapeetham" }
+    ],
+    "knowsAbout": ["Data engineering", "ETL", "Workflow automation", "Machine learning", "Healthcare interoperability", "FHIR", "AWS", "Azure"],
+    "sameAs": ["https://www.linkedin.com/in/nirmal-amirth/", "https://github.com/nirmal-25"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="brand" id="brand" href="#top" aria-label="Back to top">Nirmal Amirthalingam</a>
+      <nav aria-label="Primary">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch color theme"></button>
+        <a class="btn btn--small" id="navResume" href="#" target="_blank" rel="noopener">Resume</a>
+        <button class="icon-btn nav__menu" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="heroName">
+      <div class="hero__text">
+        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span><span id="availability"></span></p>
+        <h1 id="heroName" class="hero__name reveal"></h1>
+        <p class="hero__headline reveal" id="headline"></p>
+        <div class="hero__intro reveal" id="intro"></div>
+        <div class="hero__cta reveal" id="heroCta"></div>
+      </div>
+      <figure class="hero__photo reveal">
+        <div class="photo-frame"><img id="photo" alt="" width="600" height="600" /></div>
+        <figcaption class="mono" id="photoCaption"></figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap metrics reveal" aria-label="Impact at a glance">
+      <ul id="metrics"></ul>
+    </section>
+
+    <section class="wrap section" id="work" aria-labelledby="workTitle">
+      <header class="section__head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="workTitle">Problems I've owned in production</h2>
+      </header>
+      <div class="work-grid" id="workGrid"></div>
+    </section>
+
+    <section class="wrap section" id="experience" aria-labelledby="expTitle">
+      <header class="section__head reveal">
+        <p class="eyebrow">Experience</p>
+        <h2 id="expTitle">Where I've worked</h2>
+      </header>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section class="wrap section" id="projects" aria-labelledby="projTitle">
+      <header class="section__head reveal">
+        <p class="eyebrow">Projects</p>
+        <h2 id="projTitle">Things I've built outside work</h2>
+      </header>
+      <div class="filters reveal" id="filters" role="group" aria-label="Filter projects"></div>
+      <div class="proj-grid" id="projGrid"></div>
+    </section>
+
+    <section class="wrap section" id="research" aria-labelledby="resTitle">
+      <header class="section__head reveal">
+        <p class="eyebrow">Research &amp; education</p>
+        <h2 id="resTitle">Publications, degrees and skills</h2>
+      </header>
+      <div class="research">
+        <div class="research__col reveal">
+          <h3 class="subhead">Publications</h3>
+          <ul class="pubs" id="pubs"></ul>
+          <h3 class="subhead">Education</h3>
+          <ul class="edu" id="edu"></ul>
+          <h3 class="subhead">Credentials</h3>
+          <ul class="creds" id="creds"></ul>
+        </div>
+        <div class="research__col reveal">
+          <h3 class="subhead">Toolkit</h3>
+          <dl class="skills" id="skills"></dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="contact" aria-labelledby="contactTitle">
+      <div class="contact reveal">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contactTitle">Let's talk</h2>
+        <p id="contactBlurb"></p>
+        <div class="contact__actions" id="contactActions"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p id="footerText"></p>
+  </footer>
+
+  <noscript>
+    <p style="padding:1rem;text-align:center">
+      Nirmal Amirthalingam · Senior Data Engineer · Chicago, IL ·
+      <a href="mailto:nirmalamirth99@gmail.com">nirmalamirth99@gmail.com</a> ·
+      <a href="https://www.linkedin.com/in/nirmal-amirth/">LinkedIn</a> ·
+      <a href="https://github.com/nirmal-25">GitHub</a> ·
+      <a href="assets/Resume_NirmalAmirthalingam.pdf">Resume</a>
+    </p>
+  </noscript>
+
+  <script src="content.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
