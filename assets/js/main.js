@@ -87,10 +87,20 @@
     if (p.github) links += '<a href="' + p.github + '" target="_blank" rel="noopener" aria-label="' + p.title + ' on GitHub">' + ICON.github + "</a>";
     if (p.url) links += '<a href="' + p.url + '" target="_blank" rel="noopener" aria-label="' + p.title + ' live page">' + ICON.ext + "</a>";
     var thumb = p.image ? '<div class="proj__thumb"><img src="' + p.image + '" alt="' + p.title + '"' + (p.imagePosition ? ' style="object-position:' + p.imagePosition + '"' : "") + " /></div>" : "";
+    var textLink = p.url && p.linkLabel ? '<a class="card__link" href="' + p.url + '" target="_blank" rel="noopener">' + p.linkLabel + ICON.ext + "</a>" : "";
+    if (p.wide) {
+      return '<article class="proj proj--wide reveal" data-type="' + p.type.join("|") + '">' +
+        '<div class="proj__side">' + thumb + textLink + chips(p.stack) + "</div>" +
+        '<div class="proj__body">' +
+        '<div class="proj__top"><span>' + p.year + " · " + p.type.join(" · ") + '</span><span class="proj__links">' + links + "</span></div>" +
+        "<h3>" + p.title + "</h3><p>" + p.desc + "</p>" +
+      "</div></article>";
+    }
     return '<article class="proj reveal' + (p.image ? " proj--image" : "") + '" data-type="' + p.type.join("|") + '">' + thumb +
+      '<div class="proj__body">' +
       '<div class="proj__top"><span>' + p.year + " · " + p.type.join(" · ") + '</span><span class="proj__links">' + links + "</span></div>" +
-      "<h3>" + p.title + "</h3><p>" + p.desc + "</p>" + chips(p.stack) +
-    "</article>";
+      "<h3>" + p.title + "</h3><p>" + p.desc + "</p>" + textLink + chips(p.stack) +
+    "</div></article>";
   }).join("");
 
   var types = ["All"];

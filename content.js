@@ -183,8 +183,23 @@ window.SITE = {
   /* ---------- Projects ----------
    * type drives the filter chips. image (optional) shows a picture on the card;
    * imagePosition (optional, e.g. "top") picks which part of the picture to keep.
+   * wide: true makes the tile two columns wide (picture left, text right).
+   * linkLabel (optional) adds a text link to `url` at the bottom of the tile.
    */
   projects: [
+    {
+      title: "CarePulse: Predicting Patient Fall Risk",
+      wide: true,
+      type: ["AI/ML", "Data"],
+      year: "2025",
+      image: "assets/img/projects/carepulse.jpg",
+      desc: "Falls are a leading cause of injury in hospitals, and they lengthen stays and delay discharge. Most hospitals still score fall risk with static checklists like the Morse Fall Scale, which ignore what is already in the EHR. CarePulse predicts fall risk and length of stay from those hidden signals: blood-pressure volatility, polypharmacy, opioid dose, therapy delays and prior falls, trained on the MU clinical falls dataset (about 50K patients, 1.5M encounters). SHAP turns each prediction into plain-language reasons, and the results are served through a FastAPI service, a Streamlit dashboard, an LLM assistant that answers patient-specific questions, and a patient-portal mock-up for clinicians.",
+      stack: ["Python", "XGBoost", "scikit-learn", "SHAP", "Clinical-BERT", "Dask", "FastAPI", "Streamlit", "LangChain", "Ollama (Mistral)"],
+      github: "",
+      // Paste the Google Drive share link for the demo screenshots here:
+      url: "",
+      linkLabel: "Demo screenshots",
+    },
     {
       title: "Text-to-Image GANs",
       type: ["AI/ML"],
@@ -220,9 +235,11 @@ window.SITE = {
       title: "Trending YouTube Video Analytics",
       type: ["Data"],
       year: "2022",
+      image: "assets/img/projects/youtube-analytics.jpg",
+      imagePosition: "left top",
       desc: "Sentiment on trending videos across countries: raw JSON preprocessed with AWS Lambda and Spark, loaded to S3 with Glue ETL, visualized in D3.js, Tableau and QuickSight.",
       stack: ["Spark", "AWS Glue", "Lambda", "D3.js", "Tableau"],
-      github: "",
+      github: "https://github.com/nirmal-25/YouTube-Analytics-and-Sentiment-Analysis",
       url: "",
     },
     {
